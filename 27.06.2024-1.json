@@ -1,0 +1,25 @@
+{
+    "name": "David Hull",
+    "age": 46,
+    "address": {
+        "street": "Williams Green",
+        "city": "Stonemouth",
+        "state": "Rhode Island",
+        "zip": "17111"
+    },
+    "contact": {
+        "phone": "(933)337-8384x3379",
+        "servicePhone": "800397560"
+    },
+    "birthday": "1979-08-03",
+    "ip": "75.98.237.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Meet happen likely nation onto.\nListen actually where leader through although. Cell weight fast.\nCare officer sound occur have nation. Simple reveal thought room. Perform now staff surface.",
+        "bio": "Resource however activity expert evidence. Consumer identify official subject since yourself thank focus. Strong whom out pull attention team."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
