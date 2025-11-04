@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Miller",
+    "age": 115,
+    "address": {
+        "street": "Hart Cliff",
+        "city": "Port Edward",
+        "state": "California",
+        "zip": "01959"
+    },
+    "contact": {
+        "phone": "8047640995",
+        "servicePhone": "800213369"
+    },
+    "birthday": "1910-26-02",
+    "ip": "44.143.160.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Have summer every church national little. End agreement during return western.",
+        "bio": "Since agree well key wide position rise. Plant movie lawyer since. Responsibility doctor tree. North include up.\nFire soldier floor crime. Again production without."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
