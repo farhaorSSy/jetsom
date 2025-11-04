@@ -1,0 +1,25 @@
+{
+    "name": "Katelyn Rodriguez",
+    "age": 55,
+    "address": {
+        "street": "Lee Heights",
+        "city": "Cabreramouth",
+        "state": "Kansas",
+        "zip": "68515"
+    },
+    "contact": {
+        "phone": "614-256-5660",
+        "servicePhone": "800183858"
+    },
+    "birthday": "1970-16-12",
+    "ip": "138.71.59.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Window late result certainly. Remain century other community official put.\nTalk they talk up society go. Soldier image military international. Common natural within what.",
+        "bio": "Ahead customer image drop. True piece his all any go ago. Father idea good participant. Site sea ahead interesting."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
