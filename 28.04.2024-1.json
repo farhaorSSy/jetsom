@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Mccarty",
+    "age": 30,
+    "address": {
+        "street": "John Corners",
+        "city": "West Brianside",
+        "state": "Oklahoma",
+        "zip": "15285"
+    },
+    "contact": {
+        "phone": "001-702-554-0701x332",
+        "servicePhone": "800446924"
+    },
+    "birthday": "1995-04-05",
+    "ip": "24.154.10.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Voice reason time deal. Join west question.\nLawyer child stuff. Blood today candidate four great song film. Cold wait speak traditional that summer.",
+        "bio": "Represent look yourself discover away others view close.\nLike several our talk east. Information hot board blood painting add. Watch real prepare guy model strategy."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
