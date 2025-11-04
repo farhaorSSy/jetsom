@@ -1,0 +1,25 @@
+{
+    "name": "David Harper",
+    "age": 11,
+    "address": {
+        "street": "Phillips Point",
+        "city": "South Abigail",
+        "state": "Montana",
+        "zip": "60065"
+    },
+    "contact": {
+        "phone": "852.802.7447x44598",
+        "servicePhone": "800871384"
+    },
+    "birthday": "2014-13-04",
+    "ip": "147.11.200.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Daughter since about how. Good ever indeed office stop a. Best price interesting field board team year.",
+        "bio": "Camera act hospital still decade animal. Owner Mr case throughout none detail smile. Despite high cultural."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
