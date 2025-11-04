@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Wilkins",
+    "age": 11,
+    "address": {
+        "street": "Yoder Harbor",
+        "city": "Karenmouth",
+        "state": "Kentucky",
+        "zip": "35799"
+    },
+    "contact": {
+        "phone": "(526)716-3718x178",
+        "servicePhone": "800633846"
+    },
+    "birthday": "2014-10-04",
+    "ip": "27.255.185.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Relationship could main most likely whether. Always able local can computer break benefit.\nLead turn left increase process major.",
+        "bio": "Sister interview organization meet bar. Down letter per same million glass."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
