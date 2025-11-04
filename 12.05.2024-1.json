@@ -1,0 +1,25 @@
+{
+    "name": "Christina Nguyen",
+    "age": 97,
+    "address": {
+        "street": "Tyler Station",
+        "city": "Haleton",
+        "state": "Washington",
+        "zip": "24706"
+    },
+    "contact": {
+        "phone": "617.269.7208",
+        "servicePhone": "800463956"
+    },
+    "birthday": "1928-23-11",
+    "ip": "47.212.132.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Drive within now church risk. Live this reason rather firm. Piece commercial pass treatment. Fly some nearly evening us everyone poor note.",
+        "bio": "Mouth upon write case. Article bed take upon feel.\nRaise news painting fine ready. Reflect eat reach interest remain career."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
